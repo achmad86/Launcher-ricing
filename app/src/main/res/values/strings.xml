@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">HyprRice</string>
+    <string name="notification_listener_label">HyprRice Media Reader</string>
+    <string name="workspace_content_desc">Workspace %1$d</string>
+    <string name="menu_button_desc">Open launcher menu</string>
+    <string name="app_drawer_desc">Open app drawer</string>
+    <string name="wifi_status_desc">Wi-Fi status</string>
+    <string name="bluetooth_status_desc">Bluetooth status</string>
+    <string name="battery_status_desc">Battery level</string>
+    <string name="media_prev_desc">Previous track</string>
+    <string name="media_play_pause_desc">Play or pause</string>
+    <string name="media_next_desc">Next track</string>
+    <string name="notes_placeholder"># Type your notes here…&#10;- rice status: active&#10;- wm: hyprdroid</string>
+    <string name="media_permission_title">Notification access required</string>
+    <string name="media_permission_hint">Enable access to read active media sessions and control playback.</string>
+    <string name="media_no_session">No active media session</string>
+    <string name="media_no_session_hint">Start playing music in any media app.</string>
+    <string name="grant_access">Grant Access</string>
+    <string name="search_apps_hint">grep -i apps…</string>
+    <string name="settings_title">~/.config/hypr/settings.conf</string>
+    <string name="default_launcher_action">Set as Default Launcher</string>
+</resources>
